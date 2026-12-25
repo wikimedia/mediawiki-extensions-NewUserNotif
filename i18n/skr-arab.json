@@ -1,0 +1,10 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"newusernotifsubj": "$1 کیتے نویں ورتن آلا اطلاع",
+	"newusernotif-desc": "جݙاں ورتن آلا کھاتے بݨدے ہن تاں ای میل اطلاع بھیجیندی ہے",
+	"newusernotifbody": "سلام $1،$3 تے $4 تے نواں ورتن آلا کھاتہ، $2، بݨایا ڳیا ہے۔"
+}
